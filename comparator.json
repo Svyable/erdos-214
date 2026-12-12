@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos214.erdos_214",
+    "Erdos214.erdos_214.variants.juhasz"
+  ],
+  "definition_names": [
+    "Erdos214.unitSquare",
+    "Erdos214.UnitDistanceAvoiding",
+    "Erdos214.HasRedCopies",
+    "Erdos214.k"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

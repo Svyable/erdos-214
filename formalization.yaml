@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# DRAFT — not submitted. Palomar submission is Sven's per-action decision.
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 214: red congruent copies of any four points (Juhász)"
+  description: >-
+    Lean 4 formalization of Erdős Problem 214 as stated in
+    google-deepmind/formal-conjectures (214.lean, main 9c07ad10):
+    erdos_214 (unit square) and erdos_214.variants.juhasz
+    (HasRedCopies 4). Juhász 1979; Lean formalization by Aristotle /
+    Wouter van Doorn ported in Solution/Port.lean with attribution,
+    bridge in Solution.lean. Classical formalization/port — not new
+    mathematics, not a novel resolution, not conditional.
+  authors: ["Wouter van Doorn", "Sven Hardy Benson"]
+  license: "unknown (ported source repository plby/lean-proofs carries no license file; original authors retain all rights in Solution/Port.lean)"
+  responsible_maintainers: ["Sven Hardy Benson"]
+classification:
+  arxiv: ["math.CO", "math.MG"]
+  msc2020: ["05C55", "52C10"]
+sources:
+  - title: "Ramsey type theorems in the plane"
+    authors: ["Rozália Juhász"]
+    id: "Ju79"
+    type: "paper"
+    location: "J. Combin. Theory Ser. A 27 (1979), 152-160"
+    relationship: "formalizes"
+    author_endorsement: "n/a"
+related_formalizations:
+  - id: "https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos214.lean"
+    relationship: "adapts"
+    note: "Ported verbatim apart from namespace rename, attribution header, removal of trailing #print axioms/aliases; see PORT-CHANGES.md. No license file in source repo (checked 2026-12-11)."
