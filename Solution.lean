@@ -38,7 +38,8 @@ lemma red_copy (S : Set ℝ²) (hS : UnitDistanceAvoiding S) (K : Fin 4 → ℝ�
   refine ⟨p, fun i => ?_, hcong.symm⟩
   have hi := hred i
   by_contra hmem
-  simp [c, hmem] at hi
+  have hmemS : p i ∈ S := by simpa using hmem
+  simp [c, hmemS] at hi
 
 theorem erdos_214 :
     ∀ S : Set ℝ², UnitDistanceAvoiding S →
