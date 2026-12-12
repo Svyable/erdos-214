@@ -14,6 +14,8 @@ import Solution.Port
 
 open scoped Congruent EuclideanGeometry
 
+local notation "ℝ²" => EuclideanSpace ℝ (Fin 2)
+
 namespace Erdos214
 def unitSquare : Fin 4 → ℝ² := ![!₂[0, 0], !₂[1, 0], !₂[1, 1], !₂[0, 1]]
 def UnitDistanceAvoiding (S : Set ℝ²) : Prop := ∀ x ∈ S, ∀ y ∈ S, dist x y ≠ 1

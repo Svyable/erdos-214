@@ -11,6 +11,8 @@ import Mathlib
 
 open scoped Congruent EuclideanGeometry
 
+local notation "ℝ²" => EuclideanSpace ℝ (Fin 2)
+
 namespace Erdos214
 
 /-- The four vertices of a unit square. -/
